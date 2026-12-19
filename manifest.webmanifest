@@ -1,0 +1,19 @@
+{
+  "name": "FITTRACK Home",
+  "short_name": "FITTRACK",
+  "description": "Il tuo programma Full Body A/B a casa",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e1411",
+  "theme_color": "#101714",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
